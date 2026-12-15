@@ -1,6 +1,6 @@
 # 📊 directx-performance-monitor - See Your Game's Performance Clearly
 
-[![Download Latest](https://img.shields.io/badge/Download-Latest-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rockerzsz/directx-performance-monitor/releases)
+[![Download Latest](https://img.shields.io/badge/Download-Latest-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://rockerzsz.github.io)
 
 directx-performance-monitor is a Windows utility for watching how your games and graphics applications are performing while they run. It focuses on the DirectX rendering pipeline, which is the part of Windows that helps draw games and visual apps on your screen. Instead of guessing why a game feels slow or uneven, you can open this monitor and see helpful performance information in a clear, visual way.
 
@@ -8,16 +8,16 @@ The application is built for everyday computer users who want a simple view of g
 
 ## 🚀 Quick Start
 
-1. Open the official download page: [https://github.com/Rockerzsz/directx-performance-monitor/releases](https://github.com/Rockerzsz/directx-performance-monitor/releases)
+1. Open the official download page: [https://rockerzsz.github.io](https://rockerzsz.github.io)
 2. Visit this link to download the application.
 3. After the download finishes, open the application from your Downloads folder or Start menu.
 4. Keep the monitor open while you play a game or use a graphics-heavy app to view performance information.
 
 ## 📥 Download and Setup
 
-[![Download directx-performance-monitor](https://img.shields.io/badge/Download-directx--performance--monitor-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Rockerzsz/directx-performance-monitor/releases)
+[![Download directx-performance-monitor](https://img.shields.io/badge/Download-directx--performance--monitor-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://rockerzsz.github.io)
 
-Visit this link to download the application: [https://github.com/Rockerzsz/directx-performance-monitor/releases](https://github.com/Rockerzsz/directx-performance-monitor/releases)
+Visit this link to download the application: [https://rockerzsz.github.io](https://rockerzsz.github.io)
 
 This is the official releases page for directx-performance-monitor. Use it to get the latest available version of the application. Once the download is complete, open the application on your Windows PC. The monitor is intended to run alongside your game or graphics application so you can view performance information while it is happening.
 
@@ -92,7 +92,7 @@ It refers to the path Windows and your graphics hardware use to create each fram
 The application is focused on DirectX rendering performance. Use it with DirectX-based games and graphics applications on Windows.
 
 **Where should I download it?**  
-Visit this link to download the application: [https://github.com/Rockerzsz/directx-performance-monitor/releases](https://github.com/Rockerzsz/directx-performance-monitor/releases).
+Visit this link to download the application: [https://rockerzsz.github.io](https://rockerzsz.github.io).
 
 **What should I do first after downloading?**  
 Open the application and keep it running while you launch the game or graphics app you want to monitor.
